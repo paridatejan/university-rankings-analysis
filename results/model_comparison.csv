@@ -1,0 +1,5 @@
+"features","model","RMSE","MAE","R2"
+"Component scores","Linear regression",0.0325939508768077,0.0269965950988675,0.999990495046967
+"Component scores","Random forest",2.2806284622301,1.59853405354182,0.953464429565516
+"University profile only","Linear regression",9.85545412024199,7.8523194978046,0.130981057929277
+"University profile only","Random forest",8.91419917769586,7.21324592622929,0.289047428801541
